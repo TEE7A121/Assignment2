@@ -20,3 +20,4 @@ run: all
 
 clean:
 	rm -f process_creation output_program simple_program
+
