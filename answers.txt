@@ -9,3 +9,4 @@ Job of the Linker:
 
 Job of the Loader:
    The loader is an OS utility that loads an executable binary file from the disk into primary memory (RAM) for execution. It prepares the memory space, sets up stacks/heaps, and links dynamic shared libraries (such as libc.so) before jumping to the program's entry point.
+
